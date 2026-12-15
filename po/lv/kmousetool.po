@@ -5,13 +5,14 @@
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2008.
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kmousetool\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:48+0000\n"
-"PO-Revision-Date: 2024-02-13 16:18+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:32+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -60,13 +61,12 @@ msgid ""
 "discard the changes?"
 msgstr ""
 "Aktīvajā modulī ir nesaglabātas izmaiņas.\n"
-"Vai vēlaties tās pielietot pirms konfigurācijas loga aizvēršanas vai "
-"noraidīt?"
+"Vai vēlaties tās lietot pirms konfigurācijas loga aizvēršanas vai atmest?"
 
 #: kmousetool.cpp:528
 #, kde-format
 msgid "Closing Configuration Window"
-msgstr "Aizver konfigurācijas logu"
+msgstr "Konfigurācijas loga aizvēršana"
 
 #: kmousetool.cpp:549
 #, kde-format
@@ -76,12 +76,12 @@ msgid ""
 "changes?"
 msgstr ""
 "Aktīvajā modulī ir nesaglabātas izmaiņas.\n"
-"Vai vēlaties tās pielietot pirms iziet no „KMousetool“?"
+"Vai vēlaties tās lietot pirms iziešanas no „KMousetool“ vai atmest?"
 
 #: kmousetool.cpp:550
 #, kde-format
 msgid "Quitting KMousetool"
-msgstr "Iziet no „KMousetool“"
+msgstr "Iziešana no „KMousetool“"
 
 #: kmousetool.cpp:586
 #, kde-format
@@ -126,7 +126,7 @@ msgstr "&Minimālā kustība:"
 #: kmousetoolui.ui:107
 #, kde-format
 msgid "Start with &desktop session"
-msgstr "Sākt ar &darbvirsmas sesiju"
+msgstr "Palaist kopā ar &darbvirsmas sesiju"
 
 #. i18n: ectx: property (text), widget (QCheckBox, cbDrag)
 #: kmousetoolui.ui:114
@@ -160,7 +160,8 @@ msgid ""
 "To change the settings again, restart KMouseTool or use the system tray."
 msgstr ""
 "„KMouseTool“ darbosies fonā arī pēc šī loga aizvēršanas. Lai mainītu "
-"iestatījumus, pārstarējiet „KMouseTool“ vai izmantojiet sistēmas ikonu joslu."
+"iestatījumus, pārstartējiet „KMouseTool“ vai izmantojiet sistēmas ikonu "
+"joslu."
 
 #. i18n: ectx: property (text), widget (QPushButton, buttonStartStop)
 #: kmousetoolui.ui:223
