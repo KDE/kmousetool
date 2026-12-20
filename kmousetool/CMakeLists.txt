@@ -17,7 +17,6 @@ target_compile_definitions(kmousetool PRIVATE -DKMOUSETOOL_VERSION="${kmousetool
 target_link_libraries(kmousetool
     KF6::DBusAddons
     KF6::I18n
-    KF6::IconThemes
     KF6::WindowSystem
     KF6::XmlGui
     Qt6::Multimedia
