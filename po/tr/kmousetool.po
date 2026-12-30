@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the PACKAGE package.
 #
 # Translators:
-# SPDX-FileCopyrightText: 2022, 2023, 2024, 2025 Emir SARI <emir_sari@icloud.com>
+# SPDX-FileCopyrightText: 2022-2026 Emir SARI <emir_sari@icloud.com>
 # Osman Yüksel <yuxel@sonsuzdongu.com>, 2005.
 # obsoleteman <tulliana@gmail.com>, 2007-2008,2012.
 # Serhat Demirkol <serhat_demirkol@yahoo.com>, 2009.
@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: kdeaccessibility-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:48+0000\n"
-"PO-Revision-Date: 2025-01-26 13:21+0300\n"
+"PO-Revision-Date: 2026-12-29 23:50+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -20,12 +20,12 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 25.03.70\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Yıldız Kardeşler"
+msgstr "Yıldız KARDEŞLER"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
@@ -35,7 +35,7 @@ msgstr "turkishprogram@xposta.com"
 #: kmousetool.cpp:394
 #, kde-format
 msgid "The drag time must be less than or equal to the dwell time."
-msgstr "Taşıma zamanı yerleştirme zamanına eşit veya daha küçük olmalıdır."
+msgstr "Sürükleme süresi, bekleme süresinden kısa veya ona eşit olmalıdır."
 
 #: kmousetool.cpp:394
 #, kde-format
@@ -45,7 +45,7 @@ msgstr "Geçersiz Değer"
 #: kmousetool.cpp:463 kmousetool.cpp:604
 #, kde-format
 msgid "&Stop"
-msgstr "&Dur"
+msgstr "&Durdur"
 
 #: kmousetool.cpp:465 kmousetool.cpp:584 kmousetool.cpp:607
 #, kde-format
@@ -67,7 +67,7 @@ msgstr ""
 #: kmousetool.cpp:528
 #, kde-format
 msgid "Closing Configuration Window"
-msgstr "Ayar Pencereci Kapatılıyor"
+msgstr "Yapılandırma Penceresi Kapatılıyor"
 
 #: kmousetool.cpp:549
 #, kde-format
@@ -77,34 +77,34 @@ msgid ""
 "changes?"
 msgstr ""
 "Etkin modülde kaydedilmemiş değişiklikler var.\n"
-"K Fare Aracı’ndan çıkmadan önce değişikliklerin uygulanmasını mı yoksa iptal "
+"KMouseTool’dan çıkmadan önce değişikliklerin uygulanmasını mı yoksa iptal "
 "edilmelerini mi istiyorsunuz?"
 
 #: kmousetool.cpp:550
 #, kde-format
 msgid "Quitting KMousetool"
-msgstr "K Fare Aracı’dan çıkılıyor"
+msgstr "KMouseTool Uygulamasından Çıkılıyor"
 
 #: kmousetool.cpp:586
 #, kde-format
 msgid "&Configure KMouseTool..."
-msgstr "K Fare Aracı’nı &Yapılandır…"
+msgstr "KMouseTool Uygulamasını &Yapılandır…"
 
 #: kmousetool.cpp:589
 #, kde-format
 msgid "KMousetool &Handbook"
-msgstr "K Fare Aracı &El Kitabı"
+msgstr "KMouseTool &El Kitabı"
 
 #: kmousetool.cpp:591
 #, kde-format
 msgid "&About KMouseTool"
-msgstr "&Fare Aracı Hakkında"
+msgstr "KMouseTool &Hakkında"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, KMouseToolUI)
 #: kmousetoolui.ui:14 main.cpp:23 main.cpp:25
 #, kde-format
 msgid "KMouseTool"
-msgstr "Fare Aracı"
+msgstr "KMouseTool"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox1)
 #: kmousetoolui.ui:20
@@ -116,13 +116,13 @@ msgstr "Seçenekler"
 #: kmousetoolui.ui:62
 #, kde-format
 msgid "&Drag time (1/10 sec):"
-msgstr "Taşıma &süresi (1/10 saniye):"
+msgstr "Sürükleme &süresi (1/10 saniye):"
 
 #. i18n: ectx: property (text), widget (QLabel, movementLabel)
 #: kmousetoolui.ui:97
 #, kde-format
 msgid "&Minimum movement:"
-msgstr "&En kısa taşıma:"
+msgstr "&En küçük hareket:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, cbStart)
 #: kmousetoolui.ui:107
@@ -140,13 +140,13 @@ msgstr "&Akıllı sürükleme"
 #: kmousetoolui.ui:124
 #, kde-format
 msgid "&Enable strokes"
-msgstr "&Çizgileri Aç"
+msgstr "Fare &çizimlerini etkinleştir"
 
 #. i18n: ectx: property (text), widget (QLabel, dwellTimeLabel)
 #: kmousetoolui.ui:131
 #, kde-format
 msgid "Dwell &time (1/10 sec):"
-msgstr "&Yerleşme zamanı (1/10 saniye):"
+msgstr "&Bekleme süresi (1/10 saniye):"
 
 #. i18n: ectx: property (text), widget (QCheckBox, cbClick)
 #: kmousetoolui.ui:154
@@ -161,9 +161,9 @@ msgid ""
 "KMouseTool will run as a background application after you close this dialog. "
 "To change the settings again, restart KMouseTool or use the system tray."
 msgstr ""
-"Fare Aracı bu pencere kapanana kadar arka plan uygulaması olarak çalışacak. "
-"Seçenekleri yeniden değiştirmek için Fare aracını yeniden başlatın ve sistem "
-"tepsisini kullanın."
+"KMouseTool, bu iletişim kutusunu kapattıktan sonra bir arka plan uygulaması "
+"olarak çalışacak. Seçenekleri yeniden değiştirmek için KMouseTool’u yeniden "
+"başlatın ve sistem tepsisini kullanın."
 
 #. i18n: ectx: property (text), widget (QPushButton, buttonStartStop)
 #: kmousetoolui.ui:223
