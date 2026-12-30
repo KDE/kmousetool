@@ -73,18 +73,18 @@ msgid ""
 "changes?"
 msgstr ""
 "Faol modulda saqlanmagan özgarişlar mavjud.\n"
-"KMousetoolʼdan çiqişdan oldin özgarişlarni qöllaysizmi yoki ularni bekor "
+"KMousetooldan çiqişdan oldin özgarişlarni qöllaysizmi yoki ularni bekor "
 "qilasizmi?"
 
 #: kmousetool.cpp:550
 #, kde-format
 msgid "Quitting KMousetool"
-msgstr "KMousetoolʼdan çiqiş"
+msgstr "KMousetooldan çiqiş"
 
 #: kmousetool.cpp:586
 #, kde-format
 msgid "&Configure KMouseTool..."
-msgstr "KMouseToolʼni &sozlaş..."
+msgstr "KMouseToolni &sozlaş..."
 
 #: kmousetool.cpp:589
 #, kde-format
@@ -158,7 +158,7 @@ msgid ""
 "To change the settings again, restart KMouseTool or use the system tray."
 msgstr ""
 "Uşbu muloqot oynasini yopganingizdan söng KMouseTool fon ilovasi sifatida "
-"işlaydi. Sozlamalarni yana özgartiriş uçun KMouseToolʼni qayta işga tuşiring "
+"işlaydi. Sozlamalarni yana özgartiriş uçun KMouseToolni qayta işga tuşiring "
 "yoki tizim treyidan foydalaning."
 
 #. i18n: ectx: property (text), widget (QPushButton, buttonStartStop)
